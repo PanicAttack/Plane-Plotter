@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35559703/README.md)
 # Rotating Plotter
 
 A see-through aviation rotating plotter that floats over any chart on your screen. Use it to practice ground school flight planning on digital sectional charts: measure distances and read true courses as you would with a real plastic plotter.
@@ -20,7 +19,7 @@ A see-through aviation rotating plotter that floats over any chart on your scree
 
 Get **`Rotating Plotter.exe`** from the [Releases](../../releases) page and double-click it. You don't need to install anything, and you don't need Python.
 
-> **Windows SmartScreen:** The app isn't code-signed, so Windows may say "Windows protected your PC". Click **More info → Run anyway**. Because it's a single-file app, it takes a few seconds to start.
+> **Windows warning on first launch:** When you download and launch the app, a Windows warning window ("Windows protected your PC") pops up. This is because the `.exe` doesn't have a paid publisher license (code-signing certificate), not because of an actual security risk. Click **More info → Run anyway**. Because it's a single-file app, it takes a few seconds to start.
 
 ## How to use
 
@@ -104,4 +103,4 @@ This installs PyInstaller if needed and builds `dist\Rotating Plotter.exe` with 
 
 ## Disclaimer
 
-This is a **practice and study tool**, not certified navigation equipment. Don't use it for actual flight navigation. Always verify courses and distances with approved charts and instruments. Please note this was also vibe coded through Claude.
+This is a **practice and study tool**, not certified navigation equipment. Don't use it for actual flight navigation. Always verify courses and distances with approved charts and instruments.
